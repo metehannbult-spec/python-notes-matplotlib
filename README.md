@@ -1,7 +1,18 @@
-Bugün Yazılım Mühendisliği 1. sınıfta işlediğimiz son Python konusu olan Matplotlib'i çalıştım.
+# Python Notes – Data Visualization with Matplotlib
 
-Matplotlib, ilk bakışta karmaşık görünse de aslında çok zor bir konu değil. Biraz pratik yaptıkça mantığını kavramak oldukça kolaylaşıyor. Hatta şimdiye kadar gördüğümüz bazı konulara göre daha eğlenceli olduğunu düşünüyorum.
+Part of my Python learning journal. Matplotlib was the final Python topic of my first year in Software Engineering.
 
-Bunun en büyük sebebi, yazdığımız kodların sonuçlarını grafikler ve görseller halinde görebilmemiz. Verileri çizgi grafikleri, sütun grafikleri veya pasta grafikleri gibi farklı şekillerde görselleştirmek, konuyu daha ilgi çekici hale getiriyor.
+## What I learned
 
-Kısacası, Matplotlib veri görselleştirme konusunda Python'ın en faydalı kütüphanelerinden biri ve öğrenmesi de oldukça keyifli.
+- Plotting data as **line charts**, **bar charts** and **pie charts**
+- Customizing charts so the data is easy to read
+
+## Reflection
+
+Matplotlib looks complex at first glance, but it is not a difficult topic — with a bit of practice the logic becomes clear. It was also one of the most enjoyable topics so far, because you instantly see the result of your code as a chart.
+
+In short, Matplotlib is one of Python’s most useful libraries for data visualization, and it is fun to learn.
+
+## Files
+
+- `mainn.py` – plotting examples from this session
